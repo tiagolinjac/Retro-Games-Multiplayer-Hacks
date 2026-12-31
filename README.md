@@ -4,7 +4,7 @@ Patches that add more players to classic games. Each patch holds only the change
 
 ## Final Fantasy II (US) 1.1: 5 players
 
-Final Fantasy II (US) is the Super Nintendo release of Final Fantasy IV. With this patch, up to five people can each control a character in battle.
+Final Fantasy II (US) is the Super Nintendo release of Final Fantasy IV. With this patch, up to five people can each control a character in battle, the world, and menus.
 
 **Patch:** `Final Fantasy II (U) (V1.1) 5-player.bps`
 
